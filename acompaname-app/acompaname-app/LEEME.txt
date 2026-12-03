@@ -1,0 +1,20 @@
+ACOMPAÑAME - app instalable (beta)
+
+Qué es: la misma aplicación de la prueba, empaquetada para instalarla en el móvil con su logo
+y abrirla a pantalla completa, sin barra del navegador.
+
+Cómo publicarla (hace falta una sola vez, con cuenta gratuita)
+1. Sube la carpeta completa a un alojamiento web con https. Dos opciones gratuitas:
+   - Netlify: entra en netlify.com, crea una cuenta y arrastra esta carpeta a "Add new site > Deploy manually".
+   - GitHub Pages: crea un repositorio, sube estos archivos y activa Pages en Settings.
+2. Te darán una dirección web. Ábrela en el móvil de tu padre.
+
+Cómo instalarla en el móvil
+- Android (Chrome): menú de tres puntos > "Instalar aplicación" o "Añadir a la pantalla de inicio".
+- iPhone (Safari): botón Compartir > "Añadir a pantalla de inicio".
+
+Notas
+- Los datos y ajustes se guardan en cada móvil. Para pasar la configuración usa Ajustes > Copiar código.
+- Esta app no envía notificaciones push por sí sola. Para los avisos con pop-up, usa el archivo
+  de recordatorios del calendario (.ics) en el móvil de la persona mayor.
+- Las páginas de la prueba y esta app guardan los datos por separado.
